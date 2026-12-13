@@ -1,0 +1,193 @@
+slug,name_en,name_ar,dld_master_project_id,oa_master_community_id,seen_in
+800-villas,800 Villas,800 فيلا,30,,transactions;rent_contracts;units;buildings;land_registry;projects
+ah,AH,ايه اتش,177,,land_registry
+al-aryam,Al Aryam,الأريام,548,,transactions;rent_contracts;units;buildings;land_registry;projects
+al-barari,Al Barari,البراري,92,92,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+al-furjan,Al Furjan,الفرجان,12,12,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+al-khail-towers,Al Khail Towers,أبراج الخ?ل,218,218,transactions;rent_contracts;units;buildings;land_registry;service_charges
+al-khawaneej-district,AL KHAWANEEJ DISTRICT,الخوانيج ديستريكت,193,193,transactions;rent_contracts;units;buildings;land_registry;service_charges
+al-khawaneej-labour-city,Al Khawaneej Labour City,مدينة الخوانيج لسكن العمال,210,210,transactions;rent_contracts;units;buildings;land_registry;service_charges
+al-qouz,Al Qouz,القوز,,502,service_charges
+al-sufouh,Al Sufouh,الصفوح,,503,service_charges
+al-waha-villas,Al Waha Villas,فلل الواحة,29,,transactions;rent_contracts;units;buildings;land_registry;projects
+al-warsan-industrial,AL WARSAN INDUSTRIAL,الورسان الصناعية,192,192,transactions;rent_contracts;units;buildings;land_registry;service_charges
+al-wasl-district,Al Wasl District,الوصل ديستريكت,194,194,transactions;rent_contracts;buildings;land_registry;service_charges
+arabian-ranches-1,Arabian Ranches - 1,المرابع العربية - 1,509,509,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+arabian-ranches-3,Arabian Ranches 3,المرابع العربية 3,220,220,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+arabian-ranches-ii,Arabian Ranches II,المرابع العربية - 2,128,128,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+arabian-ranches-ii-azalea,Arabian Ranches II - AZALEA,المرابع العربية 2 - ازاليا,168,,land_registry;projects
+arabian-ranches-ii-camelia,Arabian Ranches II - Camelia,المرابع العربية 2 - كاميليا,166,,land_registry;projects
+arabian-ranches-ii-casa,Arabian Ranches II - CASA,المرابع العربية 2 - كازا,129,,land_registry
+arabian-ranches-ii-dhalia,Arabian Ranches II - Dhalia,المرابع العربية 2 - داهليا,165,,land_registry;projects
+arabian-ranches-ii-lila,Arabian Ranches II - LILA,المرابع العربية 2 - ليلا,164,,land_registry;projects
+arabian-ranches-ii-palma,Arabian Ranches II - PALMA,المرابع العربية 2 - بالما,163,,land_registry;projects
+arabian-ranches-ii-rasha,Arabian Ranches II - RASHA,المرابع العربية - رشا,170,,land_registry;projects
+arabian-ranches-ii-reem-community,Arabian Ranches II - Reem Community,المرابع العربية 2 - ريم كموينتي,167,,land_registry
+arabian-ranches-ii-rosa,Arabian Ranches II - ROSA,المرابع العربية - روزا,171,,land_registry;projects
+arabian-ranches-ii-samara,Arabian Ranches II - SAMARA,المرابع العربية 2 - سمارا,169,,land_registry;projects
+arabian-ranches-ii-yasmin,Arabian Ranches II - YASMIN,المرابع العربية - ياسمين,172,,land_registry;projects
+arabian-ranches-mirador,Arabian Ranches - Mirador,المرابع العربية - ميرادور,27,,land_registry
+arabian-ranches-polo-homes,Arabian Ranches - Polo Homes,المرابع العربية - بولو هومز,76,,transactions;rent_contracts;buildings;land_registry;projects
+arjan,Arjan,أرجان,96,96,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+badra,Badra,بدرة,183,183,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+barsha-heights,Barsha Heights,مرتفعات برشا,522,522,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+bluewaters-island,Bluewaters Island,جزيرة بلووترز,532,532,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+burj-khalifa,Burj Khalifa,برج خليفة,35,35,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+business-bay,Business Bay,الخليج التجاري,112,112,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+business-park,Business Park,بزنس بارك,114,,transactions;units;buildings;land_registry;projects
+city-of-arabia,City Of Arabia,ستي اوف ارابيا,90,,transactions;rent_contracts;units;buildings;land_registry;projects
+city-walk,City Walk,ستي ووك,134,134,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+culture-village,Culture Village,قرية الثقافة,118,118,transactions;land_registry;service_charges
+damac-hills,DAMAC HILLS,داماك هيلز,102,102,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+damac-hills-2,DAMAC HILLS 2,داماك هيليز 2,161,161,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+damac-lagoons,DAMAC Lagoons,داماك لاغون,99,99,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+deira,Deira,ديرة,,536,service_charges
+discovery-gardens,Discovery Gardens,الحدائق المكتشفة,13,13,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dmcc-ez1,DMCC-EZ1,مركز دبي للسلع المتعددة - المرحلة الاولى,18,,land_registry
+dmcc-ez2,DMCC-EZ2,مركز دبي للسلع المتعددة - المرحلة الثانية,17,,transactions;units;buildings;land_registry;projects
+dmcc-master-community,DMCC Master Community,مجمع مركز دبي للسلع المتعددة الرئيسي,19,19,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+down-town-jabal-ali,Down Town Jabal Ali,دون تاون جبل علي,122,122,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+downtown-dubai,DownTown Dubai,داون تاون دبي,541,541,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-creek-harbour,Dubai Creek Harbour,خور دبي,547,547,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-harbour,Dubai Harbour,دبي هاربر,213,213,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-health-care-city-phase-1,Dubai Health Care City Phase 1,مدينة دبي الطبية المرحلة الاولى,115,115,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-health-care-city-phase-2,Dubai Health Care City Phase 2,مدينة دبي الطبية المرحلة الثانية,116,116,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-hills,DUBAI HILLS,دبي هيليز,160,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-club-villas,DUBAI HILLS - CLUB VILLAS,دبي هيليز - كلوب فيلاز,152,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-emerald-hills,DUBAI HILLS - EMERALD HILLS,دبي هيليز - اميرالد هيليز,156,,transactions;rent_contracts;buildings;land_registry
+dubai-hills-estate,Dubai Hills Estate,دبي هيلز استيت,545,545,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-hills-fairway-vistas,DUBAI HILLS - FAIRWAY VISTAS,دبي هيليز - فايرويز فيستا,147,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-fairways,DUBAI HILLS - FAIRWAYS,دبي هيليز - فايرويز,146,,transactions;rent_contracts;buildings;land_registry
+dubai-hills-golf-grove,DUBAI HILLS - GOLF GROVE,دبي هيليز - غولف جروف,149,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-golf-place,DUBAI HILLS - GOLF PLACE,دبي هيليز - غولف بليس,151,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-golf-terraces,DUBAI HILLS - GOLF TERRACES,دبي هيليز - غولف تيراس,150,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-hills-grove,DUBAI HILLS - HILLS GROVE,دبي هيليز - هيليز جروف,153,,transactions;rent_contracts;buildings;land_registry
+dubai-hills-hills-view,DUBAI HILLS - HILLS VIEW,دبي هيليز - هيليز فيوز,148,,transactions;rent_contracts;buildings;land_registry
+dubai-hills-lambourghini,DUBAI HILLS - LAMBOURGHINI,دبي هيليز -  لامبورغيني,157,,transactions;land_registry
+dubai-hills-maple-1,DUBAI HILLS - MAPLE 1,دبي هيليز - مابل 1,141,,transactions;rent_contracts;buildings;land_registry
+dubai-hills-maple-2,DUBAI HILLS - MAPLE 2,دبي هيليز - مابل 2,142,,transactions;rent_contracts;buildings;land_registry
+dubai-hills-maple-3,DUBAI HILLS - MAPLE 3,دبي هيليز - مابل 3,143,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-palm-hills,DUBAI HILLS - PALM HILLS,دبي هيليز -  بالم هيليز,158,,transactions;land_registry
+dubai-hills-park,DUBAI HILLS - PARK,دبي هيليز - بارك,145,,rent_contracts;units;buildings;land_registry
+dubai-hills-parkway-vistas,DUBAI HILLS - PARKWAY VISTAS,دبي هيليز - بارك واي فيستا,154,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-parkways,DUBAI HILLS - PARKWAYS,دبي هيليز - بارك واي,155,,transactions;rent_contracts;buildings;land_registry
+dubai-hills-sidra-1,DUBAI HILLS - SIDRA 1,دبي هيليز - سيدرا 1,139,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-sidra-2,DUBAI HILLS - SIDRA 2,دبي هيليز - سيدرا 2,140,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-hills-sidra-3,DUBAI HILLS - SIDRA 3,دبي هيليز - سيدرا 3,144,,transactions;rent_contracts;buildings;land_registry;projects
+dubai-industrial-city,Dubai Industrial City,مدينة دبي الصناعية,136,136,transactions;rent_contracts;units;buildings;land_registry;service_charges
+dubai-international-academic-city,Dubai International Academic City,,127,127,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-international-financial-center,Dubai International Financial Center,مركز دبي المالي الدولي,113,,transactions;rent_contracts;units;buildings;land_registry;projects
+dubai-investment-park-first,Dubai Investment Park First,مجمع دبي للاستثمار الاول,106,106,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-investment-park-second,Dubai Investment Park Second,مجمع دبي للاستثمار الثاني,107,,transactions;rent_contracts;units;buildings;land_registry;projects
+dubai-land,Dubai Land,دبي لاند,,517,service_charges
+dubai-land-residence-complex,Dubai Land Residence Complex,مجمع دبي لاند السكني,215,215,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-life-style-city,Dubai Life Style City,دبي لايف ستايل ستي,104,,transactions;units;buildings;land_registry;projects
+dubai-marina,Dubai Marina,دبي مارينا,34,34,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-maritime-city,Dubai Maritime City,مدينة دبي الملاحية,5,5,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-outsource-city,Dubai Outsource City,مدينة دبي للتعهيد,205,205,transactions;rent_contracts;units;buildings;land_registry;service_charges
+dubai-science-park,Dubai Science Park,حديقة دبي للعلوم,501,501,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-south,Dubai South,دبي الجنوب,,524,service_charges
+dubai-south-residential-district,Dubai South Residential District,المدينة السكنية بدبي الجنوب,191,191,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-sports-city,Dubai Sports City,مدينة دبي الرياضية,98,98,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-studio-city,Dubai Studio City,مدينة دبي للستديو,94,94,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-water-canal,Dubai Water Canal,قناة دبي المائية,204,204,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-water-front,Dubai Water Front,واجهة دبي البحرية,8,8,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+dubai-world-central,Dubai World Central,دبي ورلد سنترال,123,,transactions;rent_contracts;units;buildings;land_registry;projects
+dubai-world-trade-centre,Dubai World Trade Centre,المركز التجاري,,529,service_charges
+dubiotech,Dubiotech,دبيوتك,97,,transactions;land_registry;projects
+emaar-south,Emaar South,اعمار الجنوب,546,546,land_registry;service_charges
+emirates-hills,Emirates Hills,تلال الامارات,50,50,transactions;buildings;land_registry;service_charges
+emirates-living,Emirates Living,روعة الإمارات,549,505,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+expo-city,EXPO CITY,مدينة اكسبو,550,,transactions;rent_contracts;units;buildings;land_registry;projects
+falcon-city,Falcon City,فالكون ستي,89,89,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+falconcity-of-wonders,Falconcity of Wonders,فالكن سيتي اوف وندورز,,504,service_charges
+festival-city,Festival City,فستيفال ستي,119,119,transactions;rent_contracts;units;buildings;land_registry;service_charges
+garden-view,Garden View,غردين فيو,126,,transactions;rent_contracts;buildings;land_registry
+ghaya,Ghaya,غايا,108,,land_registry
+global-village,Global Village,القرية العالمية,105,,transactions;rent_contracts;units;buildings;land_registry
+hadaeq-sheikh-mohammed-bin-rashid-disrict-7,HADAEQ SHEIKH MOHAMMED BIN RASHID - DISRICT 7,حدائق الشيخ محمد بن راشد - ديستركت 7,159,,transactions;rent_contracts;units;buildings;land_registry;projects
+ibn-battuta,Ibn Battuta,ابن بطوطة,25,,transactions;rent_contracts;units;buildings;land_registry
+international-city-phase-1,International City Phase 1,المدينة العالمية - المرحلة الاولى,23,23,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+international-city-phase-2,International City Phase 2,المدينة العالمية - المرحلة الثانية,180,,transactions;rent_contracts;units;buildings;land_registry
+international-city-phase-3,International City Phase 3,المدينة العالمية - المرحلة الثالثة,24,24,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+international-media-production-zone,International Media Production Zone,المنطقة العالمية للإنتاج الإعلامي,111,111,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jabal-ali-industrial-development,JABAL ALI INDUSTRIAL DEVELOPMENT,جبل علي الصناعية للتطوير,198,198,transactions;rent_contracts;units;buildings;land_registry;service_charges
+jabal-ali-village,Jabal Ali Village,قرية جبل علي,15,15,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jabel-ali-hills,JABEL ALI HILLS,جبل علي هيلز,197,197,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jaddaf-waterfront,Jaddaf Waterfront,جداف الواجهة المائية,214,214,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeira-bay,Jumeira Bay,جميرا باي,533,533,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeirah-garden-city,Jumeirah Garden City,جميرا جاردن سيتي,206,206,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeirah-golf-estates,Jumeirah Golf Estates,جميرا غولف للعقارات,11,11,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeirah-golf-estates-phase-b,Jumeirah Golf Estates - Phase B,جميرا غولف للعقارات - مرحلة بي,188,,transactions;buildings;land_registry;projects
+jumeirah-islands,Jumeirah Islands,جزر جميرا,21,21,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeirah-park,Jumeirah Park,جميرا بارك,20,20,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeirah-village,Jumeirah Village,قرية الجميرا,,-10,service_charges
+jumeirah-village-circle,Jumeirah Village Circle,قرية جميرا الدائرية,9,9,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeirah-village-triangle,Jumeirah Village Triangle,قرية جميرا المثلثة,10,10,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+jumeriah-beach-residence-jbr,Jumeriah Beach Residence  - JBR,جميرا بيتش ريزيدنس  - الجيه بي آر,124,124,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+la-mer,LA MER,لامير,196,196,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+lakes-deema-1,Lakes - Deema 1,البحيرات - ديما 1,57,,transactions;rent_contracts;buildings;land_registry;projects
+lakes-deema-2,Lakes - Deema 2,البحيرات - ديما 2,58,,transactions;rent_contracts;buildings;land_registry;projects
+lakes-deema-3,Lakes - Deema 3,البحيرات -  ديما 3,59,,transactions;rent_contracts;buildings;land_registry;projects
+lakes-deema-4,Lakes - Deema 4,البحيرات - ديما 4,60,,transactions;rent_contracts;buildings;land_registry;projects
+lakes-forat,Lakes - Forat,البحيرات - فرات,54,,transactions;rent_contracts;buildings;land_registry
+lakes-ghadeer,Lakes - Ghadeer,البحيرات - غدير,55,,transactions;rent_contracts;buildings;land_registry;projects
+lakes-hattan-i,Lakes - Hattan I,البحيرات - حتان 1,51,,transactions;rent_contracts;buildings;land_registry
+lakes-hattan-ii,Lakes - Hattan II,البحيرات - حتان 2,52,,transactions;rent_contracts;buildings;land_registry
+lakes-hattan-iii,Lakes - Hattan III,البحيرات - حتان 3,53,,transactions;rent_contracts;buildings;land_registry
+lakes-maeen,Lakes - Maeen,البحيرات - معين,56,,transactions;rent_contracts;buildings;land_registry
+living-legends,Living Legends,مجمع الأساطير الحية السكني,186,186,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+liwan,Liwan,ليوان,88,88,transactions;buildings;land_registry;service_charges
+liwan1,Liwan1,ليوان 1,211,211,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+liwan2,Liwan2,ليوان 2,212,212,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+madinat-badr,Madinat Badr,مدينة بدر,216,216,transactions;rent_contracts;units;buildings;land_registry;service_charges
+majan,Majan,ماجان,91,91,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+meadows-5,Meadows 5,السهول 5,65,,transactions;rent_contracts;buildings
+meadows-7,Meadows 7,السهول 7,67,,transactions;rent_contracts;buildings;land_registry
+meydan,Meydan,ميدان,121,121,transactions;units;buildings;land_registry;service_charges
+meydan-one-community,Meydan One Community,مجمع ميدان ون,200,200,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+meydan-racecourse-community,Meydan Racecourse Community,مجمع مضمار ميدان,201,201,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+mina-rashid,Mina Rashid,ميناء راشد,6,,transactions;rent_contracts;units;buildings;land_registry;projects
+mirdif,Mirdif,مردف,,507,service_charges
+mohammed-bin-rashid-al-maktoum-city-district-1-community,Mohammed Bin Rashid AL Maktoum City -District -1 Community,مجمع مدينة الشيخ محمد بن راشد آل مكتوم - ديستريكت -1,199,199,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+mohammed-bin-rashid-al-maktoum-district-11,Mohammed Bin Rashid AL Maktoum District 11,مدينة محمد بن راشد آل مكتوم – ديستركت 11,185,185,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+motor-city,Motor City,موتور ستي,95,95,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+mudon,Mudon,مدن,101,,transactions;rent_contracts;units;buildings;land_registry;projects
+nad-al-sheba,Nad Al Sheba,ند الشبا,182,182,transactions;land_registry;service_charges
+nad-al-sheba-gardens,Nad Al Sheba Gardens,ند الشبا جاردنز,217,217,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+nad-al-shiba-villas,Nad Al Shiba Villas,فلل ند الشبا,181,,land_registry
+nshama,Nshama,نشاما,,506,service_charges
+palm-deira,Palm Deira,نخلة ديرة,4,4,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+palm-jabal-ali,Palm Jabal Ali,نخلة جبل علي,7,,transactions;units;buildings;land_registry;projects
+palm-jumeirah,Palm Jumeirah,نخلة جميرا,1,1;-11,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+pearl-jumeira,Pearl Jumeira,لؤلؤة الجميرا,534,534,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+remraam,Remraam,رمرام,100,,transactions;rent_contracts;units;buildings;land_registry;projects
+residential-complex,Residential Complex,ريزيدينتشل كموبليكس,32,32,transactions;land_registry;service_charges
+rukan,Rukan,ركان,162,,transactions;rent_contracts;units;buildings;land_registry;projects
+sama-al-jadaf,Sama Al Jadaf,سما الجداف,117,,transactions;rent_contracts;units;buildings;land_registry;projects
+silicon-oasis,Silicon Oasis,واحة السيليكون,87,87,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+site-a,Site A,الموقع أ,202,202,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+sobha-hartland,SOBHA HARTLAND,شوبها هارتلاند,190,190,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+sufouh-gardens,Sufouh Gardens,حدائق الصفوح,543,543,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+tall-tower,Tall Tower,تول تاور,16,,land_registry
+tecom-site-a,TECOM Site A,تيكوم سايت ايه,133,,transactions;units;buildings;land_registry
+tecom-site-b,TECOM Site B,تيكوم سايت بي,132,,transactions;land_registry;projects
+tecom-site-c,TECOM Site C,تيكوم سايت سي,131,,transactions;rent_contracts;units;buildings;land_registry
+tecom-site-d,TECOM Site D,تيكوم سايت د,130,,transactions;rent_contracts;units;buildings;land_registry;projects
+the-gardens,The Gardens,الحدائق,14,,transactions;rent_contracts;units;buildings;land_registry
+the-greens,The Greens,الروضة,33,33,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+the-lagoons,The Lagoons,الخيران,120,,transactions;units;buildings;land_registry
+the-palmarosa,The Palmarosa,ذا بالماروزا,103,,transactions;units;buildings;land_registry;projects
+the-sustainable-city,THE SUSTAINABLE CITY,ذا ساستينبل ستي,174,,transactions;rent_contracts;units;buildings;land_registry;projects
+the-valley,The Valley,ذا فالي,219,,transactions;rent_contracts;units;buildings;land_registry;projects
+the-villa,The Villa,ذا فيلا,31,,transactions;rent_contracts;units;buildings;land_registry;projects
+the-world,The World,جزر العالم,2,,transactions;rent_contracts;units;buildings;land_registry;projects
+tijara-town,Tijara Town,تايجرا تاون,110,,transactions;rent_contracts;units;buildings;land_registry
+tilal-al-ghaf,TILAL AL GHAF,تلال الغاف,175,175,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+town-square,TOWN SQUARE,تاون سكوير,187,187,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+universe-islands,Universe Islands,جزر الكون,3,,land_registry
+uptown-mirdif,Uptown Mirdif,اب تاون مردف,135,544,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+veneto,Veneto,فينيتو,184,184,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+warsan-first-development,WARSAN FIRST DEVELOPMENT,ورسان الأولى للتطوير,195,195,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+wasl-1,Wasl 1,وصل 1,179,179,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges
+wasl-gate,Wasl Gate,وصل جيت,176,176,transactions;rent_contracts;units;buildings;land_registry;projects;service_charges

@@ -1,0 +1,302 @@
+slug,name_en,name_ar,dld_area_id,dm_community_no,master_community_slug,master_community_en,master_community_ar,seen_in
+abu-hail,Abu Hail,ابو هيل,230,126,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-asbaq,Al Asbaq,العسبق,281,,,,,transactions;units;land_registry
+al-athbah,AL Athbah,العذبة,473,431,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-aweer,Al-Aweer,العوير,423,,,,,transactions;units;land_registry
+al-aweer-first,Al Aweer First,العوير الأولى,398,711,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-aweer-second,Al Aweer Second,العوير الثانية,399,721,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-baagh,Al Baagh,الباغ,289,,,,,land_registry
+al-bada,Al Bada,البدع,276,333,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-baharna,Al Baharna,البحارنه,272,,,,,transactions;land_registry
+al-baloosh,Al-Baloosh,البلوش,273,,,,,transactions;land_registry
+al-baraha,Al Baraha,البراحه,239,122,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-barsha,Al Barsha,البرشاء,292,,,,,transactions;units;buildings;land_registry
+al-barsha-first,Al Barsha First,البرشاء الاولى,368,373,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-barsha-second,Al Barsha Second,البرشاء الثانيه,393,376,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-barsha-south-fifth,Al Barsha South Fifth,البرشاء جنوب الخامسة,442,684,jumeirah-village-triangle,Jumeirah Village Triangle,قرية جميرا المثلثة,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-barsha-south-fourth,Al Barsha South Fourth,البرشاء جنوب الرابعة,441,681,jumeirah-village-circle,Jumeirah Village Circle,قرية جميرا الدائرية,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-barsha-third,Al Barsha Third,البرشاء الثالثه,369,375,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-barshaa-south-first,Al Barshaa South First,البرشاء جنوب الاولى,415,671,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-barshaa-south-second,Al Barshaa South Second,البرشاء جنوب الثانية,414,672,dubai-science-park,Dubai Science Park,حديقة دبي للعلوم,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-barshaa-south-third,Al Barshaa South Third,البرشاء جنوب الثالثة,409,673,arjan,Arjan,أرجان,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-bastakiyah,Al-Bastakiyah,البستكيه,387,,,,,transactions
+al-buteen,Al Buteen,البطين,254,114,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-cornich,Al-Cornich,الكورنيش,431,111,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-dhagaya,Al Dhagaya,الضغايه,238,113,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-dzahiyyah-al-jadeedah,Al-Dzahiyyah Al-Jadeedah,الضاحيه الجديده,425,,,,,transactions;land_registry
+al-eyas,Al Eyas,العياص,400,283,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-faga-a,Al Faga'A,الفقع,470,945,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-fahidi,Al Fahidi,الفهيدى,283,,,,,transactions;units;buildings
+al-garhoud,Al Garhoud,القرهود,378,214,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-goze-first,Al Goze First,القوز الاولى,338,354,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-goze-fourth,Al Goze Fourth,القوز الرابعه,348,359,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-goze-industrial-first,Al Goze Industrial First,القوز الصناعيه الاولى,308,364,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-goze-industrial-fourth,Al Goze Industrial Fourth,القوز الصناعيه الرابعه,373,369,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-goze-industrial-second,Al Goze Industrial Second,القوز الصناعيه الثانيه,372,365,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-goze-industrial-third,Al Goze Industrial Third,القوز الصناعيه الثالثه,309,368,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-goze-third,Al Goze Third,القوز الثالثه,347,358,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-hamriya,Al Hamriya,الحمريه,269,313,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-hamriya-port,Al Hamriya Port,ميناء الحمريه,346,131,,,,rent_contracts;units;buildings;land_registry;valuation
+al-hathmah,Al Hathmah,الحثمة,512,956,,,,land_registry
+al-hebiah-fifth,Al Hebiah Fifth,الحبيه الخامسة,451,683,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-hebiah-first,Al Hebiah First,الحبيه الاولى,444,674,motor-city,Motor City,موتور ستي,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-hebiah-fourth,Al Hebiah Fourth,الحبيه الرابعة,435,682,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-hebiah-second,Al Hebiah Second,الحبيه الثانية,452,675,dubai-studio-city,Dubai Studio City,مدينة دبي للستديو,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-hebiah-sixth,Al Hebiah Sixth,الحبيه السادسة,531,677,mudon,Mudon,مدن,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-hebiah-third,Al Hebiah Third,الحبية الثالثة,523,676,damac-hills,DAMAC HILLS,داماك هيلز,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-hudaiba,Al Hudaiba,الحضيبه,365,322,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-jadaf,Al Jadaf,الجداف,334,326,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-jafliya,Al Jafliya,الجافليه,328,323,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-karama,Al Karama,الكرامه,271,318,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-khabeesi,Al Khabeesi,الخبيصى,247,128,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-khairan-first,Al Khairan First,الخيران الأولى,447,415,dubai-creek-harbour,Dubai Creek Harbour,خور دبي,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-khairan-second,Al Khairan  Second,الخيران الثانية,448,,,,,transactions;units;buildings;land_registry
+al-khawaneej,Al Khawaneej,الخوانيج,257,,,,,transactions
+al-khawaneej-first,Al Khawaneej First,الخوانيج الأولى,396,281,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-khawaneej-second,Al Khawaneej Second,الخوانيج الثانية,397,282,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-kheeran,Al Kheeran,الخيران,437,412,festival-city,Festival City,فستيفال ستي,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-kifaf,Al Kifaf,الكفاف,366,324,wasl-1,Wasl 1,وصل 1,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-layan-2,Al Layan 2,الليان 2,520,988,,,,land_registry
+al-layan1,Al Layan1,الليان1,519,987,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-lusaily,Al Lusaily,اللسيلى,391,931,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-maha,Al Maha,المها,499,845,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-mamzer,Al Mamzer,الممزر,231,134,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-manara,Al Manara,المناره,315,363,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-mararr,Al Mararr,المرر,339,117,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-marmoom,Al Marmoom,المرموم,288,917,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-merkadh,Al Merkadh,المركاض,412,347,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-meryal,Al Meryal,المريال,490,735,,,,land_registry
+al-mizhar,Al Mizhar,المزهر,380,,,,,transactions
+al-mizhar-first,Al Mizhar First,المزهر الاولى,316,262,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-mizhar-fourth,AL MIZHAR FOURTH,المزهر الرابعة,402,265,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-mizhar-second,Al Mizhar Second,المزهر الثانيه,394,263,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-mizhar-third,Al Mizhar Third,المزهر الثالثة,403,266,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-muhaisnah-north,Al-Muhaisnah North,محيصنه شمال,265,,,,,transactions
+al-murar-jadeed,Al-Murar Jadeed,المرر الجديد,246,,,,,transactions
+al-murar-qadeem,Al-Murar Qadeem,المرر القديم,245,,,,,transactions;land_registry
+al-murqabat,Al Murqabat,المرقبات,244,124,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-musalla-deira,Al-Musalla (Deira),المصلى - ديرة,259,,,,,transactions
+al-musalla-dubai,Al Musalla (Dubai),المصلى - دبي,268,,,,,transactions;land_registry
+al-mustashfa-west,Al-Mustashfa West,المستشفى غرب,421,,,,,transactions;units;land_registry
+al-muteena,Al Muteena,المطينه,249,123,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-nabgha,Al-Nabgha,النبغا,290,,,,,
+al-nahda-first,Al Nahda First,النهده الاولى,355,231,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-nahda-second,Al Nahda Second,النهده الثانيه,301,241,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-nahdah,Al-Nahdah,النهده,263,,,,,transactions
+al-nakhal,Al-Nakhal,النخل,377,,,,,transactions;land_registry
+al-oshoosh,Al Oshoosh,العشوش,516,975,,,,land_registry
+al-qiyadah,Al-Qiyadah,القياده,424,,,,,transactions
+al-qoaz,Al Qoaz,القوز,277,,,,,transactions;rent_contracts;units;buildings;land_registry
+al-qusais,AL QUSAIS,القصيص,305,232,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-qusais-industrial-fifth,Al Qusais Industrial Fifth,القصيص الصناعيه الخامسه,323,248,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-qusais-industrial-first,Al Qusais Industrial First,القصيص الصناعيه الاولى,363,242,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-qusais-industrial-fourth,Al Qusais Industrial Fourth,القصيص الصناعيه الرابعه,322,247,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-qusais-industrial-second,Al Qusais Industrial Second,القصيص الصناعيه الثانيه,320,243,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-qusais-industrial-third,Al Qusais Industrial Third,القصيص الصناعيه الثالثه,321,246,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-qusais-old,Al Qusais Old,القصيص القديمة,241,,,,,transactions;rent_contracts;units;buildings
+al-raffa,Al Raffa,الرفاعه,267,316,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-ras,Al Ras,الراس,242,112,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-rashidiya,Al Rashidiya,الراشديه,300,216,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-raulah,Al-Raulah,الروله,386,,,,,transactions;rent_contracts;units;land_registry
+al-rega,Al Rega,الرقه,356,119,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-riqqa-east,Al-Riqqa East,الرقه شرق,252,,,,,transactions;land_registry
+al-riqqa-west,Al-Riqqa West,الرقه غرب,253,,,,,transactions
+al-rowaiyah-first,Al Rowaiyah First,الروية الأولى,492,812,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-rowaiyah-second,Al Rowaiyah Second,الروية الثانية,493,813,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-rowaiyah-third,Al Rowaiyah Third,الرويه الثالثه,471,814,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-ruwayyah,Al Ruwayyah,الرويه,296,900,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-sabkha,Al Sabkha,السبخه,237,115,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-safaa,Al Safaa,الصفا,270,,,,,transactions
+al-saffa-first,Al Saffa First,الصفا الاولى,313,353,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-saffa-second,Al Saffa Second,الصفا الثانيه,314,357,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-safiyyah,Al-Safiyyah,الصفيه,243,,,,,transactions
+al-safouh-first,Al Safouh First,الصفوح الاولى,307,372,sufouh-gardens,Sufouh Gardens,حدائق الصفوح,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-safouh-second,Al Safouh Second,الصفوح الثانيه,371,382,site-a,Site A,الموقع أ,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-sanaiyya,Al Sanaiyya,الصناعيه,287,,,,,
+al-satwa,Al Satwa,السطوه,266,334,jumeirah-garden-city,Jumeirah Garden City,جميرا جاردن سيتي,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-shumaal,Al-Shumaal,الشمال,379,,,,,transactions
+al-souq-al-kabeer-deira,Al-Souq Al Kabeer (Deira),السوق الكبير - ديرة,250,,,,,transactions;land_registry
+al-souq-al-muqayatah,Al-Souq Al-Muqayatah,سوق المخايطه,260,,,,,
+al-suq-al-kabeer,Al Suq Al Kabeer,السوق الكبير,367,312,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-tawar,Al-Tawar,الطوار,256,,,,,transactions
+al-thanayah-fourth,Al Thanayah Fourth,الثنيه الرابعة,352,394,emirates-living,Emirates Living,روعة الإمارات,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-thanyah-fifth,Al Thanyah Fifth,الثنيه الخامسة,350,393,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-thanyah-first,Al Thanyah First,الثنيه الأولى,443,383,barsha-heights,Barsha Heights,مرتفعات برشا,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-thanyah-second,Al Thanyah Second,الثنيه الثانية,433,384,,,,rent_contracts;units;buildings;land_registry;valuation
+al-thanyah-third,Al Thanyah Third,الثنيه الثالثة,351,388,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-ttay,Al Ttay,الطي,438,284,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-twar-fifth,AL TWAR FIFTH,الطوار الخامسة,357,233,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-twar-first,Al Twar First,الطوار الاولى,358,226,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-twar-fourth,Al Twar Fourth,الطوار الرابعة,306,234,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-twar-second,Al Twar Second,الطوار الثانيه,310,227,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-twar-third,Al Twar Third,الطوار الثالثه,359,228,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-waheda,Al Waheda,الوحيده,382,132,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-wajehah-al-bhariyah,Al Wajehah Al Bhariyah,الواجهة البحرية,446,502,,,,land_registry
+al-warqa-fifth,Al Warqa Fifth,الورقاء الخامسة,450,425,,,,units;land_registry
+al-warqa-first,Al Warqa First,الورقاء الاولى,297,421,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-warqa-fourth,Al Warqa Fourth,الورقاء الرابعه,299,424,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-warqa-second,Al Warqa Second,الورقاء الثانيه,354,422,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-warqa-third,Al Warqa Third,الورقاء الثالثه,298,423,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-warsan-first,Al Warsan First,ورسان الاولى,343,621,international-city-phase-1,International City Phase 1,المدينة العالمية - المرحلة الاولى,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-warsan-second,Al Warsan Second,ورسان الثانيه,344,622,al-warsan-industrial,AL WARSAN INDUSTRIAL,الورسان الصناعية,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-warsan-third,Al Warsan Third,ورسان الثالثه,345,811,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-wasl,Al Wasl,الوصل,364,343,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-wohoosh,Al Wohoosh,الوحوش,488,727,,,,land_registry
+al-yelayiss-1,Al Yelayiss 1,اليلايس 1,506,921,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-yelayiss-2,Al Yelayiss 2,اليلايس 2,507,922,town-square,TOWN SQUARE,تاون سكوير,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-yelayiss-3,Al Yelayiss 3,اليلايس 3,508,923,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-yelayiss-4,Al Yelayiss 4,اليلايس 4,509,924,,,,transactions;buildings;land_registry;projects;valuation
+al-yelayiss-5,Al Yelayiss 5,اليلايس 5,510,925,,,,transactions;rent_contracts;buildings;land_registry;projects;valuation
+al-yufrah-1,Al Yufrah 1,اليفره 1,469,915,the-valley,The Valley,ذا فالي,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+al-yufrah-2,Al Yufrah 2,اليفره 2,449,916,,,,transactions;units;buildings
+al-yufrah-3,Al Yufrah 3,اليفره 3,528,918,,,,transactions;rent_contracts
+al-yufrah-4,Al Yufrah 4,اليفره 4,529,919,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+al-zaroob,Al Zaroob,الزروب,429,,,,,land_registry
+al-zarouniyyah,Al-Zarouniyyah,الزرعونيه,262,,,,,transactions
+almarmum-first,Almarmum First,المرموم الاولى,460,,,,,
+almarmum-third,Almarmum Third,المرموم الثالثة,461,,,,,
+almeydan,Almeydan,الميدان,440,,,,,
+anakhali,Anakhali,نخلي,487,724,,,,land_registry
+bukadra,Bukadra,بوكدرة,405,611,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+bur-dubai,Bur Dubai,بر دبى,384,,,,,transactions;rent_contracts;units;buildings;land_registry
+burj-khalifa,Burj Khalifa,برج خليفة,390,345,downtown-dubai,DownTown Dubai,داون تاون دبي,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+burj-nahar,Burj Nahar,برج نهار,236,,,,,transactions;land_registry
+business-bay,Business Bay,الخليج التجارى,526,346,business-bay,Business Bay,الخليج التجاري,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+cornich-deira,Cornich Deira,كورنيش ديره,416,121,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+dubai-international-airport,Dubai International Airport,مطار دبي الدولي,430,221,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+dubai-investment-park-first,Dubai Investment Park First,مجمع دبي للاستثمار الاول,458,598,dubai-investment-park-first,Dubai Investment Park First,مجمع دبي للاستثمار الاول,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+dubai-investment-park-second,Dubai Investment Park Second,مجمع دبي للاستثمار الثاني,459,597,dubai-investment-park-second,Dubai Investment Park Second,مجمع دبي للاستثمار الثاني,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+emirates-hills-fourth,Emirates Hills Fourth,تلال الامارات الرابعه,353,,,,,
+eyal-nasser,Eyal Nasser,عيال ناصر,235,116,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+festival-city-first,Festival City First,مدينة المهرجان الأولى,436,,,,,transactions;land_registry
+ghadeer-al-tair,Ghadeer Al tair,غدير الطير,340,355,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+ghadeer-barashy,Ghadeer Barashy,غدير براشي,514,967,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+grayteesah,Grayteesah,قريطيسه,349,941,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+hadaeq-sheikh-mohammed-bin-rashid,Hadaeq Sheikh Mohammed Bin Rashid,حدائق الشيخ محمد بن راشد,482,631,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+hafair,Hafair,حفير,521,991,,,,land_registry
+hatta,Hatta,حتا,525,891,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+hessyan-first,Hessyan First,حصيان الاولى,522,511,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+hessyan-second,Hessyan Second,حصيان الثانية,481,512,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+hor-al-anz,Hor Al Anz,هور العنز,233,127,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+hor-al-anz-east,Hor Al Anz East,هور العنز شرق,234,133,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+island-2,Island 2,جزيرة 2,527,302,jumeira-bay,Jumeira Bay,جميرا باي,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+jabal-ali,Jabal Ali,جبل على,284,500,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+jabal-ali-first,Jabal Ali First,جبل علي الأولى,445,591,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+jabal-ali-industrial-first,Jabal Ali Industrial First,جبل على الصناعية الأولى,395,599,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+jabal-ali-industrial-second,Jabal Ali Industrial Second,جبل علي الصناعية الثانية,478,518,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+jabal-ali-industrial-third,Jabal Ali Industrial Third,جبل علي الصناعية الثالثة,479,516,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+jabal-ali-second,Jabal Ali Second,جبل علي الثانية,472,592,,,,rent_contracts;units;buildings;land_registry;valuation
+jabal-ali-third,Jabal Ali Third,جبل علي الثالثة,476,593,,,,transactions;land_registry;valuation
+jumeira-island-2,Jumeira Island 2,جزيرة جميرا الثانية,530,304,,,,land_registry
+jumeira-island-first,Jumeira Island First,جزيرة جميرا الأولى,456,301,,,,
+jumeirah,Jumeirah,جميرا,383,,,,,transactions;units;land_registry
+jumeirah-first,Jumeirah First,جميرا الاولى,317,332,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+jumeirah-second,Jumeirah Second,جميرا الثانيه,375,342,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+jumeirah-third,Jumeirah Third,جميرا الثالثه,318,352,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+le-hemaira,Le Hemaira,الحميرا,496,826,,,,transactions;rent_contracts;buildings;land_registry;valuation
+lehbab,Lehbab,لهباب,294,,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+lehbab-first,Lehbab First,لهباب الاولى,489,731,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+lehbab-second,Lehbab Second,لهباب الثانية,497,831,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+madinat-al-mataar,Madinat Al Mataar,مدينة المطار,462,521,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+madinat-dubai-almelaheyah,Madinat Dubai Almelaheyah,مدينة دبي الملاحية,333,321,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+madinat-hind-1,Madinat Hind 1,مدينة هند 1,502,911,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+madinat-hind-2,Madinat Hind 2,مدينة هند 2,503,912,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+madinat-hind-3,Madinat Hind 3,مدينة هند 3,504,913,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+madinat-hind-4,Madinat Hind 4,مدينة هند 4,505,914,damac-hills-2,DAMAC HILLS 2,داماك هيليز 2,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+madinat-latifa,Madinat Latifa,مدينة لطيفة,513,961,,,,transactions;land_registry;valuation
+mankhool,Mankhool,منخول,278,317,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+margham,Margham,مرغم,295,841,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+marsa-dubai,Marsa Dubai,مرسى دبي,330,392,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+me-aisem-first,Me'Aisem First,معيصم الأول,485,685,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+me-aisem-second,Me'Aisem Second,معيصم الثانية,486,686,,,,transactions;units;buildings;land_registry;projects;valuation
+mena-jabal-ali,Mena Jabal Ali,ميناء جبل علي,477,594,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+mereiyeel,Mereiyeel,مرييل,495,821,,,,land_registry;valuation
+mirdif,Mirdif,مردف,232,251,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+muashrah-al-bahraana,Muashrah Al Bahraana,معشره البحارنه,385,,,,,transactions
+mugatrah,Mugatrah,مقطرة,518,981,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+muhaisanah-fifth,Muhaisanah Fifth,محيصنة الخامسة,475,267,,,,rent_contracts;units;buildings;land_registry
+muhaisanah-first,Muhaisanah First,محيصنه الاولى,312,261,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+muhaisanah-fourth,Muhaisanah Fourth,محيصنه الرابعه,361,245,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+muhaisanah-second,Muhaisanah Second,محيصنه الثانيه,360,264,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+muhaisanah-third,Muhaisanah Third,محيصنه الثالثه,311,244,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+muhaisna,Muhaisna,محيصنه,258,,,,,transactions
+muragab,Muragab,مرقب,524,857,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+mushrif,Mushrif,مشرف,404,252,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+mushrif-420,Mushrif,مشرف,420,,,,,transactions
+nad-al-hamar,Nad Al Hamar,ند الحمر,264,416,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+nad-al-shiba,Nad Al Shiba,ند الشبا,285,600,,,,transactions;rent_contracts;units;buildings;land_registry
+nad-al-shiba-first,Nad Al Shiba First,ند الشبا الاولى,335,618,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+nad-al-shiba-fourth,Nad Al Shiba Fourth,ند الشبا الرابعه,406,617,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+nad-al-shiba-second,Nad Al Shiba Second,ند الشبا الثانيه,336,615,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+nad-al-shiba-third,Nad Al Shiba Third,ند الشبا الثالثه,337,616,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+nad-rashid,Nad Rashid,ند راشد,427,,,,,transactions;land_registry
+nad-shamma,Nad Shamma,ند شما,327,213,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+nadd-hessa,Nadd Hessa,ند حصة,484,626,silicon-oasis,Silicon Oasis,واحة السيليكون,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+naif,Naif,نايف,362,118,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+naif-north,Naif North,نايف شمال,418,,,,,transactions
+naif-south,Naif South,نايف جنوب,251,,,,,transactions
+nazwah,Nazwah,نزوه,392,736,,,,transactions;rent_contracts;units;land_registry;valuation
+oud-al-muteena,Oud Al Muteena,عود المطينه,381,,,,,
+oud-al-muteena-474,OUD AL MUTEENA,عود المطينة,474,268,,,,rent_contracts;units;buildings;land_registry;valuation
+oud-metha,Oud Metha,عود ميثا,388,319,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+palm-deira,Palm Deira,نخلة ديرة,432,101,palm-deira,Palm Deira,نخلة ديرة,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+palm-jabal-ali,Palm Jabal Ali,نخلة جبل علي,411,501,palm-jabal-ali,Palm Jabal Ali,نخلة جبل علي,transactions;units;buildings;land_registry;projects;valuation
+palm-jumeirah,Palm Jumeirah,نخلة جميرا,410,381,palm-jumeirah,Palm Jumeirah,نخلة جميرا,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+port-saeed,Port Saeed,بور سعيد,240,129,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+ras-al-khor,Ras Al Khor,راس الخور,282,413,,,,transactions;units;land_registry;valuation
+ras-al-khor-industrial-first,Ras Al Khor Industrial First,راس الخور الصناعيه الاولى,376,612,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+ras-al-khor-industrial-second,Ras Al Khor Industrial Second,راس الخور الصناعيه الثانيه,319,613,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+ras-al-khor-industrial-third,Ras Al Khor Industrial Third,راس الخور الصناعيه الثالثه,342,614,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+rega-al-buteen,Rega Al Buteen,رقه البطين,255,125,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+remah,Remah,رماح,501,851,,,,transactions;land_registry;valuation
+riqat-masali,Riqat Masali,رقعه مسالى,408,,,,,land_registry
+saih-aldahal,Saih Aldahal,سيح الدحل,515,971,,,,transactions;rent_contracts;units;land_registry;valuation
+saih-alsalam,Saih Alsalam,سيح السلم,511,951,,,,land_registry;valuation
+saih-shuaelah,Saih Shuaelah,سيح شعيله,517,978,,,,land_registry
+saih-shuaib-1,Saih Shuaib 1,سيح شعيب 1,480,513,jabel-ali-hills,JABEL ALI HILLS,جبل علي هيلز,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+saih-shuaib-2,Saih Shuaib 2,سيح شعيب 2,453,531,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+saih-shuaib-3,Saih Shuaib 3,سيح شعيب 3,454,532,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+saih-shuaib-4,Saih Shuaib 4,سيح شعيب 4,455,533,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+shandagha,Shandagha,الشندغه,324,311,,,,rent_contracts;units;buildings;land_registry;valuation
+shandagha-east,Shandagha East,الشندغه شرق,274,,,,,transactions;units;land_registry
+shandagha-west,Shandagha West,الشندغه غرب,275,,,,,transactions;land_registry
+sikka-al-khail,Sikka Al Khail,سكه الخيل,422,,,,,
+sikkat-al-khail-north,Sikkat Al Khail North,سكه الخيل شمال,417,,,,,transactions
+sikkat-al-khail-south,Sikkat Al Khail South,سكه الخيل جنوب,419,,,,,transactions
+souq-al-lariyyah,Souq Al-Lariyyah,سوق اللاريه,428,,,,,
+souq-al-tamar,Souq Al-Tamar,سوق التمر,261,,,,,
+souq-sikkat-al-khail,Souq Sikkat Al Khail,سوق سكه الخيل,426,,,,,land_registry
+tareeq-abu-dhabi,Tareeq Abu Dhabi,طريق ابوظبى,389,,,,,
+tareeq-al-aweer,Tareeq Al Aweer,طريق العوير,291,,,,,
+tawaa-al-sayegh,Tawaa Al Sayegh,طوى الصايغ,279,451,,,,transactions;rent_contracts;units;buildings;land_registry
+tawi-al-muraqqab,Tawi Al Muraqqab,طوى مرقب,302,,,,,transactions;units;buildings;land_registry;valuation
+tawi-alfuqa,Tawi Alfuqa,طوى الفقع,407,,,,,land_registry
+trade-center-first,Trade Center First,المركز التجارى الاولى,341,335,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+trade-center-second,Trade Center Second,المركز التجارى الثانيه,329,336,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+um-al-sheif,Um Al Sheif,ام الشيف,374,367,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+um-almoameneen,Um Almoameneen,ام المؤمنين,498,835,,,,land_registry;valuation
+um-esalay,Um Esalay,ام السلي,500,847,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+um-hurair-first,Um Hurair First,ام هرير الاولى,325,314,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+um-hurair-second,Um Hurair Second,ام هرير الثانيه,326,315,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+um-ramool,Um Ramool,ام رمول,248,215,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+um-suqaim,Um Suqaim,ام سقيم,229,,,,,transactions;rent_contracts;buildings;land_registry
+um-suqaim-first,Um Suqaim First,ام سقيم الاولى,303,356,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+um-suqaim-second,Um Suqaim Second,ام سقيم الثانيه,304,362,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+um-suqaim-third,Um Suqaim Third,ام سقيم الثالثه,370,366,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+umm-addamin,Umm Addamin,أم الدمن,494,824,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+umm-hurair,Umm Hurair,ام هرير,293,,,,,
+universe-islands,Universe Islands,جزر الكون,439,888,universe-islands,Universe Islands,جزر الكون,land_registry
+wadi-al-amardi,Wadi Al Amardi,وادي العمردي,401,271,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+wadi-al-safa-2,Wadi Al Safa 2,وادي الصفا 2,464,643,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+wadi-al-safa-3,Wadi Al Safa 3,وادي الصفا 3,465,645,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+wadi-al-safa-4,Wadi Al Safa 4,وادي الصفا 4,466,646,city-of-arabia,City Of Arabia,ستي اوف ارابيا,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+wadi-al-safa-5,Wadi Al Safa 5,وادي الصفا 5,467,648,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+wadi-al-safa-6,Wadi Al Safa 6,وادي الصفا 6,434,664,arabian-ranches-1,Arabian Ranches - 1,المرابع العربية - 1,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+wadi-al-safa-7,Wadi Al Safa 7,وادي الصفا 7,463,665,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+warsan-fourth,Warsan Fourth,ورسان الرابعة,483,624,international-city-phase-3,International City Phase 3,المدينة العالمية - المرحلة الثالثة,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+world-islands,World Islands,جزر العالم,413,303,the-world,The World,جزر العالم,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+yaraah,Yaraah,يراح,468,861,,,,transactions;rent_contracts;units;buildings;land_registry;valuation
+zaabeel-first,Zaabeel First,زعبيل الاولى,331,325,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+zaabeel-second,Zaabeel Second,زعبيل الثانيه,332,337,,,,transactions;rent_contracts;units;buildings;land_registry;projects;valuation
+zabeel-east,Zabeel East,زعبيل شرق,286,,,,,
+zareeba-duviya,Zareeba Duviya,زريبه دوييه,280,,,,,transactions;rent_contracts;units;buildings;land_registry
