@@ -6,13 +6,14 @@ abstract: >-
   A dictionary of the area and master-community names of Dubai in English and Arabic, with every spelling found in the
   open registers of the Dubai Land Department (area list, transactions, rent contracts, units, buildings, land registry,
   projects, valuations, service charges) and Dubai Municipality (building register, community boundaries). Each spelling
-  is mapped to a stable slug, beside the official DLD area id and Municipality community number. Names and ids only.
+  is mapped to a stable slug, beside the official DLD area id and Municipality community number. Also one label point
+  per area with the Dubai Statistics Center population estimates. Names, ids and points only; no boundaries.
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.0"
-date-released: "2026-12-13"
+version: "1.1.0"
+date-released: "2026-12-14"
 url: "https://github.com/taza-ae/dubai-area-names"
 repository-code: "https://github.com/taza-ae/dubai-area-names"
 license: CC-BY-4.0

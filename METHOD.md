@@ -1,7 +1,8 @@
 # Method
 
 How the tables in `data/` are made. The scripts are in [`tools/`](tools/): `extract_names.py` reads the downloaded files
-and counts names, `build_tables.py` builds the four tables, `check.py` runs the checks before a release.
+and counts names, `build_tables.py` builds the four name tables, `build_points.py` builds the label points and
+population, `check.py` runs the checks before a release.
 
 ## 1. Sources
 
@@ -20,7 +21,9 @@ Open datasets of the Dubai Land Department (DLD) and Dubai Municipality (DM), do
 | `valuation` | DLD Valuations | `area_id`, `area_name_en/ar` |
 | `service_charges` | DLD Owners Association Service Charges | `master_community_id`, `master_community_name_en/ar` |
 | `dm_buildings` | DM Building Summary Information | `community_no`, `community_name_english/arabic` |
-| `dm_communities` | DM Community boundaries (KML) | `COMM_NUM`, `CNAME_E`, `CNAME_A` |
+| `dm_communities` | DM Community boundaries (KML) | `COMM_NUM`, `CNAME_E`, `CNAME_A`; the polygon only for the label point |
+| `pcgn_factfile` | [PCGN toponymic factfile: United Arab Emirates](https://www.gov.uk/government/publications/toponymic-factfiles) (September 2023) | Recommended name, name in native script, conventional name, variant names |
+| (population) | Dubai Statistics Center, Estimated Population by Community (Data.Dubai table 2123655) | Community number, estimates for 2018, 2022, 2025 |
 
 ### Source files of this edition
 
@@ -37,6 +40,8 @@ Open datasets of the Dubai Land Department (DLD) and Dubai Municipality (DM), do
 | lkp_areas | `lkp_areas_2026-10-02_06-34-03` |
 | dm_buildings | `building_summary_information_2026-10-26_15-45-26` |
 | dm_communities | `community_2026-10-20_09-28-00.kml` |
+| pcgn_factfile | `PCGN_Toponymic_Factfile-UAE.pdf` (September 2023) |
+| population | Data.Dubai table 2123655, read on 24 November 2026 |
 
 ## 2. Reading the names
 
@@ -107,20 +112,48 @@ Open datasets of the Dubai Land Department (DLD) and Dubai Municipality (DM), do
   spelling of a place, the official one included, can be looked up in one table.
 - `lang` is `ar` when the spelling has only Arabic letters, `en` when it has only Latin letters.
 - `match_key` folds what usually differs between two spellings of the same name: Unicode compatibility forms, case,
-  Arabic diacritics and tatweel, the alef forms (أ إ آ ٱ → ا), teh marbuta to heh (ة → ه), alef maqsura to yeh (ى → ي),
+  Latin accents and macrons (ī → i), Arabic diacritics and tatweel, the alef forms (أ إ آ ٱ → ا), teh marbuta to heh (ة → ه), alef maqsura to yeh (ى → ي),
   then drops everything but letters and digits. It does not fold transliteration: "AL QOUZ FIRST" and "Al Goze First"
   keep different keys and are tied only by their slug.
 - A `match_key` can belong to more than one slug (the two Mushrif areas; Arabic "قرية الجميرا" used for two
   communities). Check this before joining on the key alone.
 
-## 7. Checks before a release
+## 7. PCGN names
+
+The UK Permanent Committee on Geographical Names (PCGN) publishes a toponymic factfile for the UAE. It names three
+Dubai places that are DLD areas: Palm Jumeirah (Nakhlat Jumayrah), Palm Jebel Ali (Nakhlat Jabal ‘Alī) and The World
+Islands (Juzur al ‘Alam). Its recommended, Arabic-script, conventional and variant names for them are copied by hand
+into `tools/pcgn.csv` and added to `variants.csv` with register `pcgn_factfile`, the factfile's column as `field` and an
+empty `records`. No other place in the factfile is a Dubai area.
+
+The factfile also explains much of the spread in the registers: the BGN/PCGN system writes ق as q, while Gulf
+pronunciation gives g (Al Qouz, Al Quoz, Al Goze); the article ال is romanized Al and often seen as El; the long vowels
+are written with macrons that most registers drop (Jumayrah, Jumeirah, Jumeira). These rules are not applied to
+generate new spellings: `variants.csv` holds only spellings that a source actually uses.
+
+## 8. Label points and population
+
+- `tools/build_points.py` reads the Municipality community layer and gives each area one point: the pole of
+  inaccessibility of its community polygon (`shapely.ops.polylabel`, tolerance 10⁻⁶ degrees), the point inside the
+  polygon farthest from its edge. Coordinates are WGS 84, rounded to five decimals (about a metre). The polygons
+  themselves are not published.
+- An area gets a point through its `dm_community_no` in the DLD area list. Each such number belongs to one area and each
+  area has at most one, so there is no splitting or merging; the script stops if that changes. 232 areas have a
+  number; 8 of those numbers (301, 451, 500, 600, 888, 900, 916, 918) have no shape in the community layer of this
+  edition, which leaves 224 points.
+- Population is taken from the Dubai Statistics Center table by the same community number. The table lists communities
+  with 3,000 or more residents in 2025: 159 communities, all of them matched to an area. The figures are copied as
+  published (one community shows 0 for 2018).
+
+## 9. Checks before a release
 
 `tools/check.py` must pass: all files are UTF-8 without a byte-order mark and parse as CSV with the expected columns;
 no value has leading or trailing spaces or control or format characters; slugs are unique and well formed; every
 `name_ar` is Arabic and every `name_en` Latin; every slug in `variants.csv`, `area-communities.csv` and `areas.csv`
-exists in its table; every official name is present in `variants.csv`; no column holds prices or other values.
+exists in its table; every official name is present in `variants.csv`; no column holds prices or other values;
+every label point belongs to an area with the same community number and lies within Dubai.
 
-## 8. Known limits
+## 10. Known limits
 
 - The dictionary holds the spellings of the official registers only. Names used by listings, maps and people ("JVC",
   "Downtown") are not in it unless a register uses them.

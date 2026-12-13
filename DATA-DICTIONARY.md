@@ -54,6 +54,18 @@ Words used below:
 | `match_key` | Folded form for joining: see `METHOD.md` section 6 |
 | `kind` | `area` or `master_community` |
 | `slug` | Slug of the place in `areas.csv` or `master-communities.csv`, by `kind` |
-| `register` | Register in which the spelling was found |
-| `field` | Column of that register |
-| `records` | Rows of that register using the spelling in that column for that place |
+| `register` | Register in which the spelling was found; `pcgn_factfile` for names from the PCGN factfile |
+| `field` | Column of that register (for the factfile: `recommended_name`, `name_in_native_script`, `conventional_name`, `variant_names`) |
+| `records` | Rows of that register using the spelling in that column for that place; empty for the PCGN factfile |
+
+## `data/area-points.csv`
+
+| Column | Meaning |
+|---|---|
+| `slug` | Slug in `areas.csv` |
+| `dm_community_no` | Dubai Municipality community number, as in `areas.csv` |
+| `lat` | Latitude of the label point, WGS 84, five decimals |
+| `lon` | Longitude of the label point, WGS 84, five decimals |
+| `population_2018` | Dubai Statistics Center estimate of the community's population in 2018; empty where the table has no row |
+| `population_2022` | The same for 2022 |
+| `population_2025` | The same for 2025 |

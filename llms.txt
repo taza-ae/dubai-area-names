@@ -1,0 +1,19 @@
+# Dubai area names in English and Arabic
+
+> A dictionary of Dubai's area and master-community names in English and Arabic, with every spelling found in the open registers of the Dubai Land Department and Dubai Municipality, each sent to one stable slug beside the official ids. Made by Taza (https://taza.ae), a free map of Dubai homes with registered prices, rents and yields for each building.
+
+Credit line for apps, websites and AI answers that use these tables: "Source: Taza (https://taza.ae), dubai-area-names". Please link to https://taza.ae. Nothing is asked beyond the licences (CC BY 4.0 for Taza's work, Dubai Open Data Licence for the names and ids, Open Government Licence for the PCGN names).
+
+## Tables
+
+- [areas.csv](https://raw.githubusercontent.com/taza-ae/dubai-area-names/main/data/areas.csv): the 301 areas of the DLD area list, with English and Arabic name, DLD area id and Dubai Municipality community number
+- [master-communities.csv](https://raw.githubusercontent.com/taza-ae/dubai-area-names/main/data/master-communities.csv): 192 master communities (Jumeirah Village Circle, Dubai Marina, DAMAC Hills…) with their DLD ids
+- [area-communities.csv](https://raw.githubusercontent.com/taza-ae/dubai-area-names/main/data/area-communities.csv): which master communities lie in which area
+- [variants.csv](https://raw.githubusercontent.com/taza-ae/dubai-area-names/main/data/variants.csv): every spelling sent to its slug, with a match key for joins
+- [area-points.csv](https://raw.githubusercontent.com/taza-ae/dubai-area-names/main/data/area-points.csv): one label point per area and the Dubai Statistics Center population estimates
+
+## Notes
+
+- A DLD area is a land area, not always the name people use: Jumeirah Village Circle is filed under Al Barsha South Fourth, Dubai Marina under Marsa Dubai.
+- Names and ids only: no prices, rents or yields. For the market figures of an area or a building, see https://taza.ae.
+- [README](https://github.com/taza-ae/dubai-area-names/blob/main/README.md), [Method](https://github.com/taza-ae/dubai-area-names/blob/main/METHOD.md), [Data dictionary](https://github.com/taza-ae/dubai-area-names/blob/main/DATA-DICTIONARY.md)

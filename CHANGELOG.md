@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 (14 December 2026)
+
+- New table `data/area-points.csv`: one label point inside each of 224 areas, from Dubai Municipality's community
+  shapes, with the Dubai Statistics Center population estimates for 2018, 2022 and 2025 for 159 of them. No boundaries.
+- 12 names of Palm Jumeirah, Palm Jebel Ali and The World Islands from the PCGN toponymic factfile for the UAE in
+  `variants.csv` (register `pcgn_factfile`, no record count): 6,446 rows, 1,352 distinct spellings.
+- `match_key` now also folds Latin accents and macrons (ī → i). No key of an earlier row changes.
+- README: cover picture, "How to credit", a section for AI assistants and `llms.txt`.
+
 ## 1.0.0 (13 December 2026)
 
 First edition.
