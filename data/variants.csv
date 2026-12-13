@@ -3615,7 +3615,10 @@ Palm Deira,en,palmdeira,area,palm-deira,valuation,area_name_en,314
 نخلة جبل علي,ar,نخلهجبلعلي,area,palm-jabal-ali,projects,area_name_ar,23
 نخلة جبل علي,ar,نخلهجبلعلي,area,palm-jabal-ali,valuation,area_name_ar,127
 نخلة جبل علي,ar,نخلهجبلعلي,area,palm-jabal-ali,dm_communities,CNAME_A,1
+نخلة جبل علي,ar,نخلهجبلعلي,area,palm-jabal-ali,pcgn_factfile,name_in_native_script,
 NAKHLAT JABAL ALI,en,nakhlatjabalali,area,palm-jabal-ali,dm_communities,CNAME_E,1
+Nakhla Jabal Ali,en,nakhlajabalali,area,palm-jabal-ali,pcgn_factfile,variant_names,
+Nakhlat Jabal ‘Alī,en,nakhlatjabalali,area,palm-jabal-ali,pcgn_factfile,recommended_name,
 Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,lkp_areas,name_en,1
 Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,transactions,area_name_en,2252
 Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,units,area_name_en,898
@@ -3623,6 +3626,7 @@ Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,buildings,area_name_en,1563
 Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,land_registry,area_name_en,2433
 Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,projects,area_name_en,23
 Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,valuation,area_name_en,127
+Palm Jebel Ali,en,palmjebelali,area,palm-jabal-ali,pcgn_factfile,conventional_name,
 نخلة جميرا,ar,نخلهجميرا,area,palm-jumeirah,lkp_areas,name_ar,1
 نخلة جميرا,ar,نخلهجميرا,area,palm-jumeirah,transactions,area_name_ar,45242
 نخلة جميرا,ar,نخلهجميرا,area,palm-jumeirah,rent_contracts,area_name_ar,67141
@@ -3633,8 +3637,12 @@ Palm Jabal Ali,en,palmjabalali,area,palm-jabal-ali,valuation,area_name_en,127
 نخلة جميرا,ar,نخلهجميرا,area,palm-jumeirah,valuation,area_name_ar,1909
 نخلة جميرا,ar,نخلهجميرا,area,palm-jumeirah,dm_buildings,community_name_arabic,9
 نخلة جميرا,ar,نخلهجميرا,area,palm-jumeirah,dm_communities,CNAME_A,1
+نخلة جميرة,ar,نخلهجميره,area,palm-jumeirah,pcgn_factfile,name_in_native_script,
 NAKHLAT JUMEIRA,en,nakhlatjumeira,area,palm-jumeirah,dm_buildings,community_name_english,8
 NAKHLAT JUMEIRA,en,nakhlatjumeira,area,palm-jumeirah,dm_communities,CNAME_E,1
+Nakhlat Jumayrah,en,nakhlatjumayrah,area,palm-jumeirah,pcgn_factfile,recommended_name,
+Naklah Jumayra,en,naklahjumayra,area,palm-jumeirah,pcgn_factfile,variant_names,
+Palm Jumeira,en,palmjumeira,area,palm-jumeirah,pcgn_factfile,variant_names,
 Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,lkp_areas,name_en,1
 Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,transactions,area_name_en,45242
 Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,rent_contracts,area_name_en,67141
@@ -3643,6 +3651,7 @@ Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,buildings,area_name_en,1932
 Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,land_registry,area_name_en,3421
 Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,projects,area_name_en,60
 Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,valuation,area_name_en,1909
+Palm Jumeirah,en,palmjumeirah,area,palm-jumeirah,pcgn_factfile,conventional_name,
 بور سعيد,ar,بورسعيد,area,port-saeed,lkp_areas,name_ar,1
 بور سعيد,ar,بورسعيد,area,port-saeed,transactions,area_name_ar,1448
 بور سعيد,ar,بورسعيد,area,port-saeed,rent_contracts,area_name_ar,138363
@@ -4360,6 +4369,9 @@ Warsan Fourth,en,warsanfourth,area,warsan-fourth,valuation,area_name_en,258
 جزر العالم,ar,جزرالعالم,area,world-islands,valuation,area_name_ar,461
 جزر العالم,ar,جزرالعالم,area,world-islands,dm_buildings,community_name_arabic,6
 جزر العالم,ar,جزرالعالم,area,world-islands,dm_communities,CNAME_A,1
+جزر العالم,ar,جزرالعالم,area,world-islands,pcgn_factfile,name_in_native_script,
+Juzur al 'Alam,en,juzuralalam,area,world-islands,pcgn_factfile,recommended_name,
+The World Islands,en,theworldislands,area,world-islands,pcgn_factfile,conventional_name,
 WORLD ISLANDS,en,worldislands,area,world-islands,dm_buildings,community_name_english,6
 WORLD ISLANDS,en,worldislands,area,world-islands,dm_communities,CNAME_E,1
 World Islands,en,worldislands,area,world-islands,lkp_areas,name_en,1
