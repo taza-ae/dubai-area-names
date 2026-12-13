@@ -57,6 +57,8 @@ comms = load("master-communities.csv", ["slug", "name_en", "name_ar", "dld_maste
 links = load("area-communities.csv", ["area_slug", "community_slug", "records", "share_of_area_records",
                                       "share_of_community_records"])
 variants = load("variants.csv", ["variant", "lang", "match_key", "kind", "slug", "register", "field", "records"])
+points = load("area-points.csv", ["slug", "dm_community_no", "lat", "lon", "population_2018", "population_2022",
+                                  "population_2025"])
 
 a_slugs = unique("areas.csv", areas, "slug")
 c_slugs = unique("master-communities.csv", comms, "slug")
@@ -83,12 +85,25 @@ for r in variants:
     pool = a_slugs if r["kind"] == "area" else c_slugs if r["kind"] == "master_community" else None
     if pool is None or r["slug"] not in pool:
         errors.append(f"variants.csv: {r['variant']!r} -> unknown {r['kind']} {r['slug']}")
-    if not r["records"].isdigit() or int(r["records"]) < 1:
+    if r["register"] == "pcgn_factfile":
+        if r["records"] or r["kind"] != "area":
+            errors.append(f"variants.csv: a PCGN row has records or is not an area: {r}")
+    elif not r["records"].isdigit() or int(r["records"]) < 1:
         errors.append(f"variants.csv: bad records in {r}")
     has_ar, has_en = bool(ARABIC.search(r["variant"])), bool(re.search(r"[A-Za-z]", r["variant"]))
     want = "ar" if has_ar and not has_en else "en" if has_en and not has_ar else "mixed"
     if r["lang"] != want:
         errors.append(f"variants.csv: lang {r['lang']} for {r['variant']!r}")
+dm_of = {r["slug"]: r["dm_community_no"] for r in areas}
+unique("area-points.csv", points, "slug")
+for r in points:
+    if r["slug"] not in a_slugs or dm_of.get(r["slug"]) != r["dm_community_no"]:
+        errors.append(f"area-points.csv: {r['slug']} unknown or its community number differs from areas.csv")
+    if not (24.5 < float(r["lat"]) < 25.5 and 54.8 < float(r["lon"]) < 56.4):
+        errors.append(f"area-points.csv: point of {r['slug']} is outside Dubai")
+    pop = [r[c] for c in ("population_2018", "population_2022", "population_2025")]
+    if any(pop) and not all(x.isdigit() for x in pop):
+        errors.append(f"area-points.csv: bad population in {r}")
 # every official name is itself a variant of its slug
 vset = {(r["variant"], r["kind"], r["slug"]) for r in variants}
 for r in areas:
@@ -101,7 +116,8 @@ for r in comms:
             errors.append(f"variants.csv: official name {n!r} of {r['slug']} missing")
 
 print(f"areas {len(areas)}, master communities {len(comms)}, links {len(links)}, variant rows {len(variants)}, "
-      f"distinct spellings {len({r['variant'] for r in variants})}")
+      f"distinct spellings {len({r['variant'] for r in variants})}, label points {len(points)} "
+      f"({sum(1 for r in points if r['population_2025'])} with population)")
 if errors:
     print("\n".join(errors[:50]))
     print(f"{len(errors)} problem(s)")

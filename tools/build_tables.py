@@ -32,7 +32,7 @@ d["lkp_areas"] = [{k: _strip_format(v) for k, v in r.items()} for r in d["lkp_ar
 
 ID_REGISTERS = ("units", "buildings", "land_registry")  # rows that carry both area_id and master_project_id
 REGISTER_ORDER = ["lkp_areas", "transactions", "rent_contracts", "units", "buildings", "land_registry",
-                  "projects", "valuation", "service_charges", "dm_buildings", "dm_communities"]
+                  "projects", "valuation", "service_charges", "dm_buildings", "dm_communities", "pcgn_factfile"]
 
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 LATIN = re.compile(r"[A-Za-z]")
@@ -52,6 +52,7 @@ def slugify(s):
 def match_key(s):
     """Loose key for joining: case, spacing, punctuation and Arabic letter forms folded."""
     s = unicodedata.normalize("NFKC", s).lower()
+    s = re.sub("[\u00C0-\u024F\u1E00-\u1EFF]", lambda m: unicodedata.normalize("NFKD", m.group())[0], s)  # ī -> i
     s = re.sub(r"[\u064B-\u0652\u0640]", "", s)              # harakat, tatweel
     s = re.sub("[\u0622\u0623\u0625\u0671]", "\u0627", s)    # alef forms -> alef
     s = s.replace("\u0629", "\u0647").replace("\u0649", "\u064A")  # teh marbuta -> heh, alef maksura -> yeh
@@ -304,6 +305,14 @@ for reg, mid, aid, en, ar, n in d["master"]:
         var[(en, "master_community", s, reg, fe)] += n
     if ar:
         var[(ar, "master_community", s, reg, fa)] += n
+
+# area-level names from the PCGN toponymic factfile for the UAE (tools/pcgn.csv, copied by hand); no record counts
+PCGN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pcgn.csv")
+known_areas = set(slug_of_area.values())
+for r in csv.DictReader(open(PCGN, encoding="utf-8")):
+    if r["slug"] not in known_areas:
+        sys.exit(f"pcgn.csv: unknown area slug {r['slug']}")
+    var[(r["variant"], "area", r["slug"], "pcgn_factfile", r["field"])] = ""
 
 rows = []
 for (v, kind, s, reg, field), n in sorted(var.items(), key=lambda kv: (kv[0][1], kv[0][2], lang(kv[0][0]), kv[0][0], REGISTER_ORDER.index(kv[0][3]))):
