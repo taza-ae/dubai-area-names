@@ -1,0 +1,31 @@
+{
+  "name": "dubai-area-names",
+  "github": "taza-ae/dubai-area-names",
+  "doi": "",
+  "title": "Dubai Area Names in English and Arabic",
+  "subtitle": "Every official spelling of Dubai's areas and communities, mapped to one id",
+  "pretty_name": "Dubai area names in English and Arabic",
+  "licence": {
+    "hf": {
+      "license": "other",
+      "license_name": "dubai-open-data-licence-and-cc-by-4.0",
+      "license_link": "LICENSE.md"
+    },
+    "kaggle": "other",
+    "kaggle_fallback": "other"
+  },
+  "files": ["data/*.csv", "LICENSE.md", "METHOD.md", "DATA-DICTIONARY.md", "CHANGELOG.md", "CITATION.cff"],
+  "hf_images": [],
+  "cover": [".github/social-preview.png", "img/cover.webp"],
+  "hf_tags": ["dubai", "uae", "arabic", "gazetteer", "place-names", "transliteration", "entity-resolution", "real-estate", "open-data", "tabular", "dubai-land-department"],
+  "hf_size": "1K<n<10K",
+  "hf_configs": [
+    {"config_name": "areas", "data_files": "data/areas.csv", "default": true},
+    {"config_name": "master_communities", "data_files": "data/master-communities.csv"},
+    {"config_name": "area_communities", "data_files": "data/area-communities.csv"},
+    {"config_name": "variants", "data_files": "data/variants.csv"}
+  ],
+  "kaggle_keywords": ["real estate", "geography", "text", "tabular", "asia", "arabic"],
+  "notebook_title": "Dubai area names: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-area-names"
+}
