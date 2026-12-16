@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- New `NOTICE` file with the credit line.
+- README: short FAQ, BibTeX, links to the editions on other platforms and to the rest of Taza's open data. No data
+  changed.
+
 ## 1.1.0 (14 December 2026)
 
 - New table `data/area-points.csv`: one label point inside each of 224 areas, from Dubai Municipality's community

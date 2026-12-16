@@ -1,0 +1,80 @@
+{
+ "area-communities.csv": {
+  "description": "Which master community lies in which area, with record counts",
+  "columns": {
+   "area_slug": "Slug in areas.csv",
+   "community_slug": "Slug in master-communities.csv",
+   "records": "Rows of the DLD units, buildings and land registry with this area and this master community",
+   "share_of_area_records": "records ÷ all rows of the area in those three registers",
+   "share_of_community_records": "records ÷ all rows of the community in those three registers"
+  }
+ },
+ "area-points.csv": {
+  "description": "One label point per area, with population estimates",
+  "columns": {
+   "slug": "Slug in areas.csv",
+   "dm_community_no": "Dubai Municipality community number, as in areas.csv",
+   "lat": "Latitude of the label point, WGS 84, five decimals",
+   "lon": "Longitude of the label point, WGS 84, five decimals",
+   "population_2018": "Dubai Statistics Center estimate of the community's population in 2018; empty where the table has no row",
+   "population_2022": "Dubai Statistics Center estimate of the community's population in 2022; empty where the table has no row",
+   "population_2025": "Dubai Statistics Center estimate of the community's population in 2025; empty where the table has no row"
+  }
+ },
+ "areas.csv": {
+  "description": "Every area of the Dubai Land Department list with its slug, names and official ids",
+  "columns": {
+   "slug": "Slug of the area",
+   "name_en": "English name in the DLD area list, as written there",
+   "name_ar": "Arabic name in the DLD area list, as written there",
+   "dld_area_id": "area_id of the DLD registers",
+   "dm_community_no": "Dubai Municipality community number given for the area in the DLD area list; empty where the list has 0",
+   "master_community_slug": "Slug of the area's master community in master-communities.csv, only where the registers leave no doubt; empty otherwise",
+   "master_community_en": "English name of that master community",
+   "master_community_ar": "Arabic name of that master community",
+   "seen_in": "Registers in which the area id appears, separated by ;"
+  }
+ },
+ "master-communities.csv": {
+  "description": "Master communities and projects with their ids",
+  "columns": {
+   "slug": "Slug of the master community",
+   "name_en": "English name, the one most used in the DLD units, buildings and land registry (or in the service-charge register for communities only it has)",
+   "name_ar": "Arabic name, chosen the same way; empty for one community with no Arabic name",
+   "dld_master_project_id": "master_project_id of the DLD registers; empty for communities only the service-charge register has",
+   "oa_master_community_id": "master_community_id of the service-charge register; several ids are separated by ;",
+   "seen_in": "Registers in which the community appears, separated by ;"
+  }
+ },
+ "variants.csv": {
+  "description": "Every official spelling, sent to its slug",
+  "columns": {
+   "variant": "The spelling, as written in the register (spaces at the ends removed)",
+   "lang": "en (Latin letters only) or ar (Arabic letters only)",
+   "match_key": "Folded form for joining: see METHOD.md section 6",
+   "kind": "area or master_community",
+   "slug": "Slug of the place in areas.csv or master-communities.csv, by kind",
+   "register": "Register in which the spelling was found; pcgn_factfile for names from the PCGN factfile",
+   "field": "Column of that register (for the factfile: recommended_name, name_in_native_script, conventional_name, variant_names)",
+   "records": "Rows of that register using the spelling in that column for that place; empty for the PCGN factfile"
+  }
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "METHOD.md": {
+  "description": "How the tables are made, and their limits"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every column explained"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ }
+}

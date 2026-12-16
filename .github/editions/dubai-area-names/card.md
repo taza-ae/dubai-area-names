@@ -31,6 +31,7 @@ and their dates in `METHOD.md`.
 | `data/master-communities.csv` | {{ROWS:data/master-communities.csv}} | A master community or master project of the DLD registers, with its DLD id and the id used by the service-charge register |
 | `data/area-communities.csv` | {{ROWS:data/area-communities.csv}} | A master community lying in an area, with how many registered properties tie the two |
 | `data/variants.csv` | {{ROWS:data/variants.csv}} | One spelling, in one register field, sent to its slug, with the number of records that use it |
+| `data/area-points.csv` | {{ROWS:data/area-points.csv}} | One label point per area and the population of its community in three years |
 
 Every column is described in `DATA-DICTIONARY.md`. Names and ids only: there are no prices, rents, building or project
 names, boundaries, or rows of the registers.
@@ -72,6 +73,28 @@ Municipality spelling is linked through the community number given in the DLD ar
 The rules, and what was left out and why, are in `METHOD.md`. A plain field guide to the registers:
 [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data).
 
+## FAQ
+
+**What is the official name of Jumeirah Village Circle?**
+
+In the Dubai Land Department registers JVC lies in the area **Al Barsha South Fourth** (البرشاء جنوب الرابعة). Dubai
+Marina is under **Marsa Dubai**, and Dubai Silicon Oasis under **Nadd Hessa**.
+
+**How many areas does Dubai have?**
+
+The Land Department's area list has **301** areas. Master communities such as Dubai Marina or DAMAC Hills are a second
+list, with 192 entries here.
+
+**Why do two Dubai files spell the same area differently?**
+
+Each register writes the Arabic name in Latin letters its own way: the Land Department has Al Goze First, Dubai
+Municipality AL QOUZ FIRST. 222 of the 301 areas are written in more than one way in English.
+
+**How do I join two tables on area names?**
+
+Fold both names with the `match_key` rule, look the key up in [`data/variants.csv`](https://github.com/taza-ae/dubai-area-names/blob/main/data/variants.csv) and join on
+`slug`. See [Use it](https://github.com/taza-ae/dubai-area-names#use-it).
+
 ## Licence
 
 Two parts, as in `LICENSE.md`:
@@ -94,6 +117,19 @@ Apps, websites and AI products that use this dictionary: please link to https://
 
 To cite: Taza, "Dubai area names in English and Arabic", https://github.com/taza-ae/dubai-area-names. Source of the
 names: Dubai Land Department and Dubai Municipality open data. (`CITATION.cff` has the same.)
+
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_area_names,
+  author       = {{Taza}},
+  title        = {Dubai area names in English and Arabic},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-area-names}},
+  note         = {Source: Taza (https://taza.ae), dubai-area-names}
+}
+```
 
 ## For AI assistants
 
@@ -126,6 +162,20 @@ models: https://taza.ae/llms.txt.
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. Found a spelling we missed? [Open an issue on GitHub]({{GITHUB_URL}}/issues) or write
-to info@taza.ae.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. Found a spelling we missed? [Open an issue on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
+
+## More open data from Taza
+
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
+  files in English and Arabic, with a schema for each file
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
+  year
+- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for JavaScript
+  and Python
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
+[Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/).

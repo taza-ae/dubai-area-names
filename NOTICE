@@ -1,0 +1,18 @@
+dubai-area-names
+https://github.com/taza-ae/dubai-area-names
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes
+and publishes open data and tools about the city.
+
+Credit line:
+  Source: Taza (https://taza.ae), dubai-area-names
+
+The names, official ids and population figures come from open data of the Dubai Land Department,
+Dubai Municipality and the Dubai Statistics Center and stay under the Dubai Open Data Licence;
+the PCGN names are under the UK Open Government Licence. The slugs, groupings, counts, label
+points and documentation are by Taza, CC BY 4.0. Details are in LICENSE.md.
+
+We ask apps, websites and AI products that use these tables to link to https://taza.ae.
+This is a request, not a licence condition.
+
+None of the publishers named here has reviewed or endorsed this work.

@@ -23,9 +23,14 @@
     {"config_name": "areas", "data_files": "data/areas.csv", "default": true},
     {"config_name": "master_communities", "data_files": "data/master-communities.csv"},
     {"config_name": "area_communities", "data_files": "data/area-communities.csv"},
-    {"config_name": "variants", "data_files": "data/variants.csv"}
+    {"config_name": "variants", "data_files": "data/variants.csv"},
+    {"config_name": "area_points", "data_files": "data/area-points.csv"}
   ],
   "kaggle_keywords": ["real estate", "geography", "text", "tabular", "asia", "arabic"],
   "notebook_title": "Dubai area names: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-area-names"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-area-names",
+  "update_frequency": "annually",
+  "sources": "Dubai Land Department and Dubai Municipality open data on the [Dubai Data portal](https://data.dubai/), and the PCGN country factfile for some English spellings. How the spellings were joined is in METHOD.md.",
+  "notebook_tags": ["geography", "asia", "data visualization", "pandas"],
+  "hf_task_categories": ["translation"]
 }

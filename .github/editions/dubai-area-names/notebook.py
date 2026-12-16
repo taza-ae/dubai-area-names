@@ -5,6 +5,8 @@
 # This dictionary by [Taza](https://taza.ae/) collects every spelling found in the open registers of the Dubai Land
 # Department and Dubai Municipality and sends each one to a stable id (slug), so tables can be joined on names.
 #
+# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+#
 # GitHub: [taza-ae/dubai-area-names](https://github.com/taza-ae/dubai-area-names) ·
 # Prices and rents by area and building: [taza.ae](https://taza.ae/)
 
@@ -28,7 +30,8 @@ areas = table("areas.csv")
 communities = table("master-communities.csv")
 links = table("area-communities.csv")
 variants = table("variants.csv")
-variants["records"] = variants["records"].astype(int)
+# Spellings that come from a list of names, not from register rows, have no count: treat it as 0.
+variants["records"] = pd.to_numeric(variants["records"]).fillna(0).astype(int)
 print(len(areas), "areas,", len(communities), "master communities,", variants["variant"].nunique(), "distinct spellings")
 areas.head()
 
