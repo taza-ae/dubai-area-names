@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-area-names"><img src="img/cover.png" alt="Dubai area names in English and Arabic: every official spelling mapped to one id. Taza open data." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai area names in English and Arabic
@@ -10,6 +12,7 @@ the official ids beside it, and a table that sends each spelling to that id, so 
 differently can be joined.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-area-names)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-area-names)<!--/kaggle-->
 
 ## Why it exists
@@ -115,7 +118,8 @@ Why two parts, and a template for your own data: [How to licence DLD-derived dat
 
 Apps, websites and AI products that use this dictionary: please link to https://taza.ae.
 
-To cite: Taza, "Dubai area names in English and Arabic", https://github.com/taza-ae/dubai-area-names. Source of the
+To cite: Taza, "Dubai area names in English and Arabic", https://github.com/taza-ae/dubai-area-names,
+doi:{{DOI}}. Source of the
 names: Dubai Land Department and Dubai Municipality open data. (`CITATION.cff` has the same.)
 
 As BibTeX:
@@ -127,6 +131,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-area-names}},
+  doi          = {{{DOI}}},
   note         = {Source: Taza (https://taza.ae), dubai-area-names}
 }
 ```
