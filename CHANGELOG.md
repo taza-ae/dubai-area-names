@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.1 (17 December 2026)
 
+- First release archived on Zenodo, with a DOI. No change in the data.
 - New `NOTICE` file with the credit line.
 - README: short FAQ, BibTeX, links to the editions on other platforms and to the rest of Taza's open data. No data
   changed.

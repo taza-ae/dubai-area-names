@@ -39,6 +39,11 @@
       "resource_type": "dataset"
     },
     {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://github.com/taza-ae",
       "relation": "isPartOf",
       "resource_type": "other"
