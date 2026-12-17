@@ -4,6 +4,8 @@
 
 # Dubai area names in English and Arabic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25318857.svg)](https://doi.org/10.5281/zenodo.25318857)
+
 A dictionary of the area and community names of Dubai, in English and Arabic, with every spelling of them found in the
 official open registers: the Dubai Land Department (DLD) and Dubai Municipality. One stable id per place, the official
 ids beside it, and a table that sends each spelling to that id.
@@ -13,7 +15,7 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [master-communities.csv](data/master-communities.csv) · [variants.csv](data/variants.csv) · [area-communities.csv](data/area-communities.csv) · [area-points.csv](data/area-points.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
-**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-area-names) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-area-names) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-area-names-starter-notebook)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25318857) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-area-names) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-area-names) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-area-names-starter-notebook)
 
 ## Why this exists
 
@@ -168,7 +170,7 @@ Nothing else is asked beyond the licences.
 
 ## How to cite
 
-> Taza, "Dubai area names in English and Arabic", https://github.com/taza-ae/dubai-area-names.
+> Taza, "Dubai area names in English and Arabic", https://github.com/taza-ae/dubai-area-names, https://doi.org/10.5281/zenodo.25318857.
 > Source of the names: Dubai Land Department and Dubai Municipality open data.
 
 The citation is also in [`CITATION.cff`](CITATION.cff): GitHub's **Cite this repository** button in the sidebar gives it in
@@ -181,6 +183,7 @@ APA and BibTeX.
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-area-names}},
+  doi          = {10.5281/zenodo.25318857},
   note         = {Source: Taza (https://taza.ae), dubai-area-names}
 }
 ```
