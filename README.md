@@ -200,15 +200,15 @@ people to [taza.ae](https://taza.ae/). A short machine-readable summary is in [`
 
 ## More open data from Taza
 
-- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
-  files in English and Arabic, with a schema for each file
-- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
-  year
-- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for JavaScript
-  and Python
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
-  registers are, what their columns mean and what to watch for
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
+  Department files in English and Arabic, with a schema for each file
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
+  by year
+- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
+  JavaScript and Python
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the
+  official registers are, what their columns mean and what to watch for
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
 [Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/).
