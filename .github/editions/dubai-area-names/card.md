@@ -100,17 +100,19 @@ Fold both names with the `match_key` rule, look the key up in [`data/variants.cs
 
 ## Licence
 
-Two parts, as in `LICENSE.md`:
+Three parts, as in `LICENSE.md`:
 
-- **The names and official ids** come from open data of the Dubai Land Department and Dubai Municipality and stay under
-  the **Dubai Open Data Licence** of the [Dubai Data portal](https://data.dubai/): free use, commercial included; credit
-  the publishers as the source; do not suggest that they endorse your work; an adapted copy of the names is shared under
-  the same licence.
-- **The slugs, the grouping of spellings under them, the record counts, the links between areas and communities and
-  the documentation** are Taza's work under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **The names, official ids and population estimates** come from open data of the Dubai Land Department, Dubai
+  Municipality and the Dubai Statistics Center and stay under the **Dubai Open Data Licence** of the
+  [Dubai Data portal](https://data.dubai/): free use, commercial included; credit the publishers as the source; do not
+  suggest that they endorse your work; an adapted copy of the names is shared under the same licence.
+- **The slugs, the grouping of spellings under them, the record counts, the links between areas and communities, the
+  label points and the documentation** are Taza's work under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **The twelve PCGN rows** of `data/variants.csv` (register `pcgn_factfile`) are under the UK
+  [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - The Dubai Land Department and Dubai Municipality have not reviewed or endorsed this dictionary.
 
-Why two parts, and a template for your own data: [How to licence DLD-derived data](https://github.com/taza-ae/dubai-open-property-data/blob/main/LICENSING-DLD-DATA.md).
+Why the Dubai part and Taza's part are licensed apart, and a template for your own data: [How to licence DLD-derived data](https://github.com/taza-ae/dubai-open-property-data/blob/main/LICENSING-DLD-DATA.md).
 
 ## How to credit
 

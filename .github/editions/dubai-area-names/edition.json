@@ -30,7 +30,7 @@
   "notebook_title": "Dubai area names: starter notebook",
   "credit_line": "Source: Taza (https://taza.ae), dubai-area-names",
   "update_frequency": "annually",
-  "sources": "Dubai Land Department and Dubai Municipality open data on the [Dubai Data portal](https://data.dubai/), and the PCGN country factfile for some English spellings. How the spellings were joined is in METHOD.md.",
+  "sources": "Dubai Land Department, Dubai Municipality and Dubai Statistics Center open data on the [Dubai Data portal](https://data.dubai/), and the PCGN country factfile for some English and Arabic spellings. How the spellings were joined is in METHOD.md.",
   "notebook_tags": ["geography", "asia", "data visualization", "pandas"],
   "hf_task_categories": ["translation"]
 }
