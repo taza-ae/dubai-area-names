@@ -24,8 +24,8 @@ The area and community names, the official ids and the community shapes behind t
 data of the Dubai Land Department and Dubai Municipality, and the population estimates from the Dubai Statistics Center,
 all published on the Dubai Data portal (https://data.dubai/) under the Dubai Open Data Licence. They remain
 under their publishers' terms: credit the Dubai Land Department and Dubai Municipality as the source, and do not suggest
-that they endorse your work. This repository holds names and ids only and no rows of the registers; to work with the
-records themselves, take them from the publisher.
+that they endorse your work. This repository holds names, ids, label points and population estimates, and no rows of the
+registers; to work with the records themselves, take them from the publisher.
 
 ## PCGN names
 

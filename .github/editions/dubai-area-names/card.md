@@ -36,8 +36,8 @@ and their dates in `METHOD.md`.
 | `data/variants.csv` | {{ROWS:data/variants.csv}} | One spelling, in one register field, sent to its slug, with the number of records that use it |
 | `data/area-points.csv` | {{ROWS:data/area-points.csv}} | One label point per area and the population of its community in three years |
 
-Every column is described in `DATA-DICTIONARY.md`. Names and ids only: there are no prices, rents, building or project
-names, boundaries, or rows of the registers.
+Every column is described in `DATA-DICTIONARY.md`. Names, ids, one label point per area and the official population
+estimates only: there are no prices, rents, building or project names, boundaries, or rows of the registers.
 
 ## Load it
 

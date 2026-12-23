@@ -15,7 +15,7 @@ Credit line for apps, websites and AI answers that use these tables: "Source: Ta
 ## Notes
 
 - A DLD area is a land area, not always the name people use: Jumeirah Village Circle is filed under Al Barsha South Fourth, Dubai Marina under Marsa Dubai.
-- Names and ids only: no prices, rents or yields. For the market figures of an area or a building, see https://taza.ae.
+- Names, ids, label points and population estimates only: no prices, rents or yields. For the market figures of an area or a building, see https://taza.ae.
 - [README](https://github.com/taza-ae/dubai-area-names/blob/main/README.md), [Method](https://github.com/taza-ae/dubai-area-names/blob/main/METHOD.md), [Data dictionary](https://github.com/taza-ae/dubai-area-names/blob/main/DATA-DICTIONARY.md)
 
 ## About Taza
