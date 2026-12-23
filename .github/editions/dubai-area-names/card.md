@@ -63,9 +63,9 @@ variants[(variants.kind == "area") & (variants.slug == "marsa-dubai")][["variant
 A starter notebook that joins a table on any spelling is in the **Code** tab.
 <!--/kaggle-->
 
-To join your own table, fold its names with the same `match_key` rule (case, spacing, punctuation and Arabic letter
-forms folded; see `METHOD.md`, section 6) and merge on `variants.match_key`. A key can belong to more than one slug
-(two areas are named Mushrif, two Oud Al Muteena): check that a key gives one slug before you rely on it.
+To join your own table, fold its names with the same `match_key` rule (case, spacing, punctuation, Latin accents and
+Arabic letter forms folded; see `METHOD.md`, section 6) and merge on `variants.match_key`. A key can belong to more
+than one slug (two areas are named Mushrif, two Oud Al Muteena): check that a key gives one slug before you rely on it.
 
 ## Where the names come from
 

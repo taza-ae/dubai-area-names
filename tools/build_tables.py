@@ -50,7 +50,7 @@ def slugify(s):
 
 
 def match_key(s):
-    """Loose key for joining: case, spacing, punctuation and Arabic letter forms folded."""
+    """Loose key for joining: case, spacing, punctuation, Latin accents and Arabic letter forms folded."""
     s = unicodedata.normalize("NFKC", s).lower()
     s = re.sub("[\u00C0-\u024F\u1E00-\u1EFF]", lambda m: unicodedata.normalize("NFKD", m.group())[0], s)  # ī -> i
     s = re.sub(r"[\u064B-\u0652\u0640]", "", s)              # harakat, tatweel
