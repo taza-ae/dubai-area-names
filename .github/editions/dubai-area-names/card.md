@@ -50,7 +50,7 @@ variants = load_dataset("{{HF_ID}}/dubai-area-names", "variants", split="train")
 variants[(variants.kind == "area") & (variants.slug == "marsa-dubai")][["variant", "lang", "register", "records"]]
 ```
 
-Tables (configs): `areas` (default), `master_communities`, `area_communities`, `variants`.
+Tables (configs): `areas` (default), `master_communities`, `area_communities`, `variants`, `area_points`.
 <!--/hf-->
 <!--kaggle-->
 ```python
