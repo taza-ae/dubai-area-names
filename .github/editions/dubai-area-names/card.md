@@ -176,12 +176,12 @@ about the city. Found a spelling we missed? [Open an issue on GitHub]({{GITHUB_U
 
 - [UAE place names bench](https://github.com/taza-ae/uae-place-names-bench): a test of how well search models match
   place names written in Arabic and in English
+- [Arabic map labels lab](https://github.com/taza-ae/arabic-map-labels-lab): a test stand that shows how five web
+  map libraries draw Arabic place names, and how to fix what breaks
 - [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
   Department files in English and Arabic, with a schema for each file
 - [UAE address kit](https://github.com/taza-ae/uae-address-kit): UAE addresses for checkout and sign-up forms, in
   English and Arabic, for JavaScript and Python
-- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
-  by year
 - [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
