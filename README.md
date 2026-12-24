@@ -15,6 +15,8 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [master-communities.csv](data/master-communities.csv) · [variants.csv](data/variants.csv) · [area-communities.csv](data/area-communities.csv) · [area-points.csv](data/area-points.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/spellings-dark.svg"><img src="img/spellings.svg" alt="Bar chart: 104 of Dubai's 301 official areas have more than one English spelling in the open registers, capitals ignored. 197 areas have one spelling, 82 have two, 12 three, 8 four and 2 five." width="640"></picture></p>
+
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25318857) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-area-names) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-area-names) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-area-names-starter-notebook)
 
 ## Why this exists
@@ -44,7 +46,8 @@ and every official spelling of it, so a table that says "AL QUOZ FIRST" and one 
 | [`data/variants.csv`](data/variants.csv) | 6,446 | One spelling, in one register field, sent to its slug, with the number of records that use it (1,352 distinct spellings, 12 of them from the PCGN factfile) |
 | [`data/area-points.csv`](data/area-points.csv) | 224 | One label point (latitude, longitude) inside an area, and its estimated population in 2018, 2022 and 2025 where Dubai Statistics Center publishes it (159 areas) |
 
-222 of the 301 areas are written in more than one way in English across the registers, and 99 in Arabic.
+222 of the 301 areas are written in more than one way in English across the registers (104 if capitals are ignored), and
+99 in Arabic.
 The columns are described in [`DATA-DICTIONARY.md`](DATA-DICTIONARY.md); where each name comes from and the rules for
 joining them are in [`METHOD.md`](METHOD.md).
 
