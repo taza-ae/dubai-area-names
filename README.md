@@ -203,14 +203,14 @@ people to [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_c
 
 ## More open data from Taza
 
+- [UAE place names bench](https://github.com/taza-ae/uae-place-names-bench): a test of how well search models match
+  place names written in Arabic and in English
 - [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
   Department files in English and Arabic, with a schema for each file
+- [UAE address kit](https://github.com/taza-ae/uae-address-kit): UAE addresses for checkout and sign-up forms, in
+  English and Arabic, for JavaScript and Python
 - [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
   by year
-- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
-  JavaScript and Python
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the
-  official registers are, what their columns mean and what to watch for
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-area-names&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-area-names&utm_content=readme) ·
