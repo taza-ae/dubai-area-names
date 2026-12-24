@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2 (24 December 2026)
+
+No name, id, spelling or point changed.
+
+- The licence note, the summary for assistants and the Zenodo record say what the tables hold: names, ids, label points
+  and population estimates, not names and ids only.
+- Checks of the tables, the links and the release number on every push.
+
 ## 1.1.1 (17 December 2026)
 
 - First release archived on Zenodo, with a DOI. No change in the data.
