@@ -10,8 +10,7 @@ A dictionary of the area and community names of Dubai, in English and Arabic, wi
 official open registers: the Dubai Land Department (DLD) and Dubai Municipality. One stable id per place, the official
 ids beside it, and a table that sends each spelling to that id.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-area-names&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-area-names&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [master-communities.csv](data/master-communities.csv) · [variants.csv](data/variants.csv) · [area-communities.csv](data/area-communities.csv) · [area-points.csv](data/area-points.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
@@ -203,6 +202,12 @@ people to [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_c
 - The Dubai Land Department and Dubai Municipality have not reviewed or endorsed this dictionary.
 - Editions and corrections are listed in [`CHANGELOG.md`](CHANGELOG.md). The source files of each edition are listed in [`METHOD.md`](METHOD.md).
 - Found a spelling we missed, or a wrong link? [Open an issue](https://github.com/taza-ae/dubai-area-names/issues/new) or write to info@taza.ae
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-area-names&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-area-names&utm_content=about)**
 
 ## More open data from Taza
 
