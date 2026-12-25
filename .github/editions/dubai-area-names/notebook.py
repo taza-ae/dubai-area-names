@@ -5,7 +5,7 @@
 # This dictionary by [Taza](https://taza.ae/) collects every spelling found in the open registers of the Dubai Land
 # Department and Dubai Municipality and sends each one to a stable id (slug), so tables can be joined on names.
 #
-# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+# [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 #
 # GitHub: [taza-ae/dubai-area-names](https://github.com/taza-ae/dubai-area-names) ·
 # Prices and rents by area and building: [taza.ae](https://taza.ae/)
